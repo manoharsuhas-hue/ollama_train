@@ -11,9 +11,6 @@ from langchain_core.prompts import (
 from langchain_ollama import ChatOllama
 import streamlit as st
 
-# Load environment variables from the expected directory
-load_dotenv("./../.env")
-
 # Streamlit Page Setup
 st.set_page_config(page_title="GitHub RAG Assistant", layout="centered")
 st.title("📄 GitHub PDF Q&A with Ollama")
